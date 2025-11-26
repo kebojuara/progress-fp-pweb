@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Sahamsiswa - Portal Berita Saham</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="logo">
+            <span class="logo-mark">SS</span>
+            <div class="logo-text">
+                <h1>Sahamsiswa</h1>
+                <p>Portal Berita Saham untuk Mahasiswa</p>
+            </div>
+        </div>
+
+        <form class="search-bar" action="search.php" method="get">
+            <input type="text" name="q" placeholder="Cari berita saham, ticker, atau kripto...">
+            <button type="submit">Cari</button>
+        </form>
+
+        <a href="admin/login.php" class="login-link">Login Admin</a>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li class="active"><a href="index.php">Beranda</a></li>
+            <li><a href="kategori.php?market=saham_id">Saham Indonesia</a></li>
+            <li><a href="kategori.php?market=saham_us">Saham US</a></li>
+            <li><a href="kategori.php?market=crypto">Crypto</a></li>
+            <li><a href="kategori.php">Semua Kategori</a></li>
+        </ul>
+    </nav>
+
+    <main class="page">
+        <section class="headline-section">
+            <h2>Headline Hari Ini</h2>
+            <article class="headline-card">
+                <div class="headline-tag">Saham Indonesia</div>
+                <h3>IHSG Menguat, Sektor Perbankan Pimpin Kenaikan</h3>
+                <p>
+                    Indeks Harga Saham Gabungan (IHSG) dibuka menguat pada perdagangan hari ini,
+                    didorong oleh aksi beli pada saham-saham perbankan big caps...
+                </p>
+                <div class="headline-meta">
+                    <span>Penulis: Admin Sahamsiswa</span>
+                    <span>Dipublikasikan: 27 November 2025</span>
+                </div>
+                <a href="detail.php?id=1" class="btn-primary">Baca Selengkapnya</a>
+            </article>
+        </section>
+
+        <section class="content-layout">
+            <section class="news-list">
+                <div class="section-header">
+                    <h2>Berita Terbaru</h2>
+                    <select name="filter" class="filter-select">
+                        <option value="">Semua Market</option>
+                        <option value="saham_id">Saham Indonesia</option>
+                        <option value="saham_us">Saham US</option>
+                        <option value="crypto">Crypto</option>
+                    </select>
+                </div>
+
+                <article class="news-card">
+                    <div class="news-meta-top">
+                        <span class="badge badge-id">Saham Indonesia</span>
+                        <span class="ticker">BBCA</span>
+                    </div>
+                    <h3><a href="detail.php?id=2">BBCA Cetak Laba Bersih, Bagaimana Prospek Dividen?</a></h3>
+                    <p>
+                        PT Bank Central Asia Tbk (BBCA) melaporkan kenaikan laba bersih kuartal III,
+                        didorong pertumbuhan kredit konsumsi dan fee-based income...
+                    </p>
+                    <div class="news-meta-bottom">
+                        <span>27 Nov 2025</span>
+                        <span>Oleh: Fajar Baskoro</span>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-meta-top">
+                        <span class="badge badge-us">Saham US</span>
+                        <span class="ticker">AAPL</span>
+                    </div>
+                    <h3><a href="detail.php?id=3">Apple Naik Setelah Rilis MacBook Baru</a></h3>
+                    <p>
+                        Saham Apple Inc. (AAPL) menguat di sesi perdagangan kemarin setelah
+                        perusahaan mengumumkan lini MacBook terbaru berbasis chip generasi berikutnya...
+                    </p>
+                    <div class="news-meta-bottom">
+                        <span>27 Nov 2025</span>
+                        <span>Oleh: Tim Sahamsiswa</span>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-meta-top">
+                        <span class="badge badge-crypto">Crypto</span>
+                        <span class="ticker">BTC</span>
+                    </div>
+                    <h3><a href="detail.php?id=4">Bitcoin Tembus Level Psikologis Baru</a></h3>
+                    <p>
+                        Harga Bitcoin (BTC) kembali menembus level psikologis penting,
+                        dipicu oleh sentimen positif ETF spot dan kenaikan volume perdagangan...
+                    </p>
+                    <div class="news-meta-bottom">
+                        <span>26 Nov 2025</span>
+                        <span>Oleh: Crypto Desk</span>
+                    </div>
+                </article>
+
+                <div class="pagination">
+                    <a href="#" class="page-link active">1</a>
+                    <a href="#" class="page-link">2</a>
+                    <a href="#" class="page-link">3</a>
+                    <span class="page-link disabled">...</span>
+                    <a href="#" class="page-link">Berikutnya &raquo;</a>
+                </div>
+            </section>
+
+            <aside class="sidebar">
+                <section class="sidebar-section">
+                    <h3>Ringkasan Market</h3>
+                    <ul class="market-summary">
+                        <li>
+                            <span>IHSG</span>
+                            <span class="value">7.100</span>
+                            <span class="change up">+0,85%</span>
+                        </li>
+                        <li>
+                            <span>S&amp;P 500</span>
+                            <span class="value">4.600</span>
+                            <span class="change up">+0,40%</span>
+                        </li>
+                        <li>
+                            <span>BTC/USDT</span>
+                            <span class="value">68.000</span>
+                            <span class="change down">-1,20%</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="sidebar-section">
+                    <h3>Trending Ticker</h3>
+                    <ul class="ticker-list">
+                        <li><span>BBRI</span><span>Bank Rakyat Indonesia</span></li>
+                        <li><span>TSLA</span><span>Tesla Inc.</span></li>
+                        <li><span>ETH</span><span>Ethereum</span></li>
+                    </ul>
+                </section>
+
+                <section class="sidebar-section">
+                    <h3>Newsletter</h3>
+                    <p>Dapatkan rangkuman berita saham terbaik setiap minggu.</p>
+                    <form action="subscribe.php" method="post" class="newsletter-form">
+                        <input type="email" name="email" placeholder="Email kamu...">
+                        <button type="submit">Berlangganan</button>
+                    </form>
+                </section>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Sahamsiswa. Dibuat sebagai Final Project.</p>
+    </footer>
+</body>
+</html>
